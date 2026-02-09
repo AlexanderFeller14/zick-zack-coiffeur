@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+  <title id="t">Styling-Werkzeuge</title>
+  <desc id="d">Abstrakte Illustration von Schere und Kamm</desc>
+  <rect width="1000" height="520" fill="#f3eadf"/>
+  <g stroke="#102723" stroke-width="16" fill="none" stroke-linecap="round">
+    <path d="M240 120l210 150-210 150"/>
+    <path d="M760 120L550 270l210 150"/>
+    <circle cx="178" cy="112" r="58" fill="#fff"/>
+    <circle cx="178" cy="412" r="58" fill="#fff"/>
+    <circle cx="822" cy="112" r="58" fill="#fff"/>
+    <circle cx="822" cy="412" r="58" fill="#fff"/>
+  </g>
+  <rect x="370" y="430" width="260" height="34" rx="14" fill="#2f6f65"/>
+  <rect x="392" y="396" width="216" height="26" rx="12" fill="#b27a46"/>
+</svg>

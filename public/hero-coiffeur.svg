@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Coiffeur-Werkzeuge</title>
+  <desc id="desc">Illustration mit Schere, Kamm, Föhn und Salonspiegel</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8ecdf"/>
+      <stop offset="100%" stop-color="#ead9c4"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#b68452"/>
+      <stop offset="100%" stop-color="#8a5d33"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="860" fill="url(#bg)"/>
+
+  <!-- mirror -->
+  <rect x="770" y="150" width="280" height="360" rx="140" fill="#fff8ef" stroke="#7b5a3e" stroke-width="16"/>
+  <rect x="880" y="510" width="60" height="120" rx="20" fill="#7b5a3e"/>
+  <ellipse cx="910" cy="660" rx="140" ry="24" fill="#2d1f16" opacity="0.8"/>
+
+  <!-- comb -->
+  <rect x="120" y="590" width="420" height="70" rx="24" fill="#2e2017"/>
+  <g fill="#2e2017">
+    <rect x="142" y="654" width="12" height="70"/>
+    <rect x="170" y="654" width="12" height="70"/>
+    <rect x="198" y="654" width="12" height="70"/>
+    <rect x="226" y="654" width="12" height="70"/>
+    <rect x="254" y="654" width="12" height="70"/>
+    <rect x="282" y="654" width="12" height="70"/>
+    <rect x="310" y="654" width="12" height="70"/>
+    <rect x="338" y="654" width="12" height="70"/>
+    <rect x="366" y="654" width="12" height="70"/>
+    <rect x="394" y="654" width="12" height="70"/>
+    <rect x="422" y="654" width="12" height="70"/>
+    <rect x="450" y="654" width="12" height="70"/>
+    <rect x="478" y="654" width="12" height="70"/>
+  </g>
+
+  <!-- scissors -->
+  <g stroke="#21160f" stroke-width="16" stroke-linecap="round" fill="none">
+    <path d="M260 190 L540 390"/>
+    <path d="M540 190 L260 390"/>
+    <circle cx="220" cy="170" r="56" fill="#fff8ef"/>
+    <circle cx="220" cy="410" r="56" fill="#fff8ef"/>
+  </g>
+
+  <!-- dryer -->
+  <g>
+    <rect x="600" y="560" width="240" height="120" rx="50" fill="url(#accent)"/>
+    <rect x="820" y="590" width="170" height="62" rx="28" fill="#3a2618"/>
+    <rect x="670" y="640" width="54" height="130" rx="24" fill="#3a2618"/>
+    <circle cx="650" cy="620" r="18" fill="#f4e5d5" opacity="0.8"/>
+  </g>
+
+  <!-- subtle hair wave motif -->
+  <path d="M90 470 C200 420 280 520 390 470 C500 420 580 520 690 470" stroke="#9b7248" stroke-width="10" fill="none" opacity="0.5"/>
+</svg>

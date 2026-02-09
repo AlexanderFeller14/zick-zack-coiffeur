@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Salonstuhl</title>
+  <desc id="desc">Illustration eines Friseurstuhls in warmen Farben</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f7ebde"/>
+      <stop offset="100%" stop-color="#ead9c5"/>
+    </linearGradient>
+    <linearGradient id="chair" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#2f6f65"/>
+      <stop offset="100%" stop-color="#1f4e46"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="860" fill="url(#bg)"/>
+  <circle cx="1020" cy="90" r="170" fill="#ffffff66"/>
+  <rect x="370" y="250" width="460" height="240" rx="54" fill="url(#chair)"/>
+  <rect x="455" y="130" width="290" height="170" rx="42" fill="#285f56"/>
+  <rect x="565" y="480" width="70" height="170" rx="24" fill="#2b2b2b"/>
+  <ellipse cx="600" cy="710" rx="210" ry="40" fill="#262626"/>
+  <ellipse cx="600" cy="760" rx="280" ry="56" fill="#121212"/>
+</svg>

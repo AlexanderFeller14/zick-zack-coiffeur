@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #131010;
+  --color-mist: #f7f1ea;
+  --color-clay: #eadfce;
+  --color-fern: #5f3f27;
+  --color-gold: #b88752;
+  --color-sand: #d9c7b2;
+  --color-night: #1e1815;
+  --radius-lg: 1.35rem;
+  --font-body: "Avenir Next", "Avenir", "Segoe UI", "Trebuchet MS", sans-serif;
+  --font-heading: "Didot", "Bodoni MT", "Iowan Old Style", "Palatino Linotype", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background:
+    radial-gradient(circle at 12% -6%, rgba(184, 135, 82, 0.24), transparent 36%),
+    radial-gradient(circle at 92% 8%, rgba(95, 63, 39, 0.16), transparent 32%),
+    linear-gradient(180deg, #fff9f3 0%, #f5ece2 52%, #f0e6db 100%);
+  min-height: 100vh;
+}
+
+main {
+  animation: rise 0.7s ease-out both;
+}
+
+a {
+  color: inherit;
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.92), rgba(250, 241, 231, 0.9));
+  border: 1px solid rgba(30, 24, 21, 0.11);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 42px -28px rgba(25, 16, 12, 0.5);
+}
+
+.section-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
